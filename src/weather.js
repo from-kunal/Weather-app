@@ -1,13 +1,5 @@
 const APIKEY = "YYQ8WQF6FQ66ATPC22XEQ3YX8";
 
-const celsiusToFahrenhit = (temp) => {
-  return (temp * 9) / 5 + 32;
-};
-
-const fahrenheitToCelsius = (f) => {
-  return ((f - 32) * 5) / 9;
-};
-
 export const fetchWeatherData = async (location) => {
   const baseURL =
     "https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/";

@@ -2,4 +2,94 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  margin: 0;
+  border: 0;
+  padding-top: 3rem;
+  background-color: #222427;
+}
+
+#search-form {
+  display: flex;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+
+#search-input {
+  font-size: 2rem;
+  height: 3rem;
+  box-sizing: border-box;
+  padding: 0 0.75rem;
+}
+
+#search-btn {
+  height: 3rem;
+  width: 3rem;
+  box-sizing: border-box;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#search-svg {
+  height: 2rem;
+  width: 2rem;
+  display: block;
+}
+
+main {
+  width: 90vw;
+  min-width: 0;
+}
+
+#todays-weather:has(> #todays-weather-data:empty),
+#next7days-weather:empty {
+  display: none;
+}
+
+#todays-weather {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  border: 0.2rem solid black;
+  margin: 0.5rem;
+  padding: 0.5rem;
+}
+
+#current-location {
+  margin: 0 0 0.5rem;
+}
+
+#todays-weather-data {
+  display: flex;
+  min-width: 0;
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.currentHourWeather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 auto;
+  min-width: 4.5rem;
+}
+
+.currentHourWeather p {
+  margin: 0;
+}
+
+#next7days-weather {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  border: 0.2rem solid blue;
+  margin: 0.5rem;
+  padding: 0.5rem;
+}
+
+.todays-weather-data {
+  display: flex;
+  gap: 1rem;
 }
