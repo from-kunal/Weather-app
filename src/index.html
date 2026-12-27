@@ -8,5 +8,31 @@
     <link rel="stylesheet" href="./styles.css" />
     <script type="module" src="./index.js"></script>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <nav>
+        <form id="search-form">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="enter location"
+            required
+          />
+          <button type="submit" id="search-btn">
+            <img
+              src="../assets/search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+              alt="search-icon"
+              id="search-svg"
+            />
+          </button>
+        </form>
+      </nav>
+    </header>
+
+    <main>
+      <section id="todays-weather"></section>
+
+      <section id="next7days-weather"></section>
+    </main>
+  </body>
 </html>
